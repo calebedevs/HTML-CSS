@@ -4,17 +4,37 @@ body {
     background-image: url("imagens/wallpaper001.jpg")
 }
 
+main {
+    margin: 20px;
+}
+
 div.quadrado {
-    display: inline-block;
     border: 2px solid black;
     border-radius: 10px;
+    box-shadow: 1px 1px 8px rgba(0, 0, 0, 0.586);
     background-color: lightgray;
-    width: 300px;
-    height: 300px;
+    min-width: 236px;
+    min-height: 280px;
+    
 }
 
 div#quadrado1 {
     background-color: skyblue;
+    
+}
+
+div#quadrado1 .main1  {
+    background-color: white;
+    padding: 10px;
+    border-radius: 20px;
+    box-shadow: 1px 1px 0px black;
+}
+
+div#quadrado1 .main2  {
+    background-color: white;
+    padding: 10px;
+    border-radius: 20px;
+    box-shadow: 1px 1px 0px black;
 }
 
 div#quadrado2 {
