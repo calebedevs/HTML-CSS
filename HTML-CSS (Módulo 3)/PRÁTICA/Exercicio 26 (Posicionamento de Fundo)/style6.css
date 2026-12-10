@@ -1,17 +1,28 @@
 @charset "UTF-8";
 
 body {
+    /* 
     background-size: 100vh;
     background-color: black;
     background-image: url(imagens/wallpaper002.jpg);
     background-position: center center;
     background-repeat: no-repeat;
     background-size: cover;
+    background-attachment: scroll;
+    
+    Shorthand - background
+        color -> image - > position > repeat -> [size] -> attanchment
+
+        [size]: Ele não funciona, nem cover, nem scroll e nem o resto. Então o certo a se fazer é o que está aqui abaixo, usar o background-size separado do background em Shorthand.
+    */
+
+    background: black url(imagens/wallpaper002.jpg) center repeat scroll;
+    background-size: cover;
 }
 
 main {
     background-color: white;
-    width: 400px;
+    max-width: 400px;
     padding: 10px;
     margin: auto;
     border: 1px solid black;
