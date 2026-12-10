@@ -21,3 +21,39 @@ Modulo 3 - Capitulo 18
   
 -----------------------------------------------------------------------------------------------------------------------
 
+*REGRAS EM POSICIONAMENTO:
+1-Sempre quando for fazer uma posição central (particulamente em vertical e horizontal),
+  tem que saber desta regra:
+
+  Fundo (section/main) = position: relative;
+  Conteúdo (article) = position: absolute;
+  
+  Assim, fazendo isso, você desbloqueia as propriedades top, bottom, left e right.
+  
+2-Sempre quando for colocar height em main/section, coloque assim:
+
+   height: 96vh;
+   
+          *AVISO:
+  Se estiver com barra lateral 
+  (no pc), aumente 1 ou 2 vh.   
+   
+*Centralizar:
+  Agora que aprendeu a desbloquear as propriedades de posição, agora é bem mais fácil
+  centralizar o que quiser, é só seguir estes 2 passos:
+  
+  1. Colocar left e right em 50%
+  2. adicionar um trasnform: translate(), e dentro dele colocar -50%, -50%.
+  
+ -Como o código vai ficar:
+
+   left: 50%;
+   right: 50%;
+   transform: translate(-50%, -50%);
+   
+ -Algo IMPORTANTE para ser usado (no código):
+  
+   background-size: 100% 100%;
+   
+   
+  
