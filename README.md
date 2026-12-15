@@ -1,5 +1,4 @@
 # HTML & CSS
 Curso de HTML & CSS
 
-Meu nome é Mateus Calebe, sou um Dev. Iniciante, e estou aprendendo HTML e CSS com meu professor Gustavo Guanabara.
-
+Olá, Meu nome é Mateus Calebe, sou um Dev. Iniciante, e aqui está o meu Curso de HTMl e CSS totalmente público para qualquer um ver.
